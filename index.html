@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mah Azadi — independent software projects, security research, browser tools and Coinicap Markets.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Mah Azadi — Projects & Work</title>
+  <style>
+    :root{color-scheme:dark;--bg:#0b1020;--panel:#111a2e;--panel2:#151f36;--text:#edf2ff;--muted:#a9b5cc;--line:#273550;--accent:#77e0c3;--accent2:#8bb7ff;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#1b3150 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}button{font:inherit}
+    .wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.top{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid var(--line)}
+    .brand{font-weight:800;letter-spacing:.03em;color:var(--text)}.nav{display:flex;gap:22px;flex-wrap:wrap;font-size:.92rem}.nav a{color:var(--muted)}
+    .lang{border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--text);padding:7px 13px;cursor:pointer}
+    .hero{padding:88px 0 70px;max-width:850px}.eyebrow{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.15em;text-transform:uppercase}
+    h1{font-size:clamp(2.6rem,7vw,5.3rem);line-height:1.04;letter-spacing:-.055em;margin:16px 0 22px}.lead{font-size:1.2rem;color:var(--muted);max-width:740px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:9px;padding:11px 17px;border-radius:12px;background:var(--accent);color:#07131a;font-weight:750}.btn.secondary{background:var(--panel2);border:1px solid var(--line);color:var(--text)}
+    section{padding:46px 0}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:22px}h2{font-size:1.8rem;line-height:1.2;margin:0 0 8px}.sub{color:var(--muted);margin:0}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.card{background:linear-gradient(145deg,var(--panel),#0f1729);border:1px solid var(--line);border-radius:18px;padding:22px;display:flex;flex-direction:column;min-height:220px}
+    .card h3{margin:0 0 8px;font-size:1.15rem}.card p{margin:0 0 18px;color:var(--muted);flex:1}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}.tag{font-size:.75rem;color:#c5d4ed;background:#1b2942;border:1px solid #2a3c5b;padding:3px 9px;border-radius:999px}
+    .links{display:flex;gap:15px;flex-wrap:wrap;font-size:.92rem}.feature{display:grid;grid-template-columns:1.1fr .9fr;gap:20px}.featurebox{padding:26px;border-radius:18px;background:linear-gradient(135deg,#132c3b,#17233d);border:1px solid #2b4a5b}
+    .featurebox p{color:var(--muted)}.socials{display:flex;gap:12px;flex-wrap:wrap}.social{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:15px 18px;min-width:190px}.social strong{display:block;color:var(--text)}.social span{color:var(--muted);font-size:.9rem}
+    .note{border-left:3px solid var(--accent);padding:4px 0 4px 16px;color:var(--muted);margin-top:22px}
+    footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-size:.9rem;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    [dir=rtl] body{text-align:right}[dir=rtl] .note{border-left:0;border-right:3px solid var(--accent);padding:4px 16px 4px 0}[dir=rtl] .nav{direction:rtl}
+    @media(max-width:720px){.nav{display:none}.hero{padding:62px 0 45px}.grid,.feature{grid-template-columns:1fr}.section-head{display:block}.wrap{width:min(100% - 28px,var(--max))}}
+  </style>
+</head>
+<body>
+  <header class="wrap top">
+    <a class="brand" href="#">MAH AZADI</a>
+    <nav class="nav"><a href="#projects" data-i18n="navProjects">Projects</a><a href="#coinicap">Coinicap</a><a href="#about" data-i18n="navAbout">About</a><a href="#connect" data-i18n="navConnect">Connect</a></nav>
+    <button class="lang" id="langToggle" type="button">فارسی</button>
+  </header>
+  <main>
+    <div class="wrap">
+      <section class="hero" id="about">
+        <div class="eyebrow" data-i18n="eyebrow">Independent projects · Software · Research</div>
+        <h1 data-i18n="heroTitle">Building useful tools and exploring how systems work.</h1>
+        <p class="lead" data-i18n="heroLead">I'm Mah Azadi. This is a home for my software projects, experiments and ongoing work — from browser automation and security tooling to market data infrastructure.</p>
+        <div class="actions"><a class="btn" href="#projects" data-i18n="explore">Explore projects ↓</a><a class="btn secondary" href="https://github.com/libertyir" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </section>
+
+      <section id="projects">
+        <div class="section-head"><div><h2 data-i18n="projectsTitle">Projects & experiments</h2><p class="sub" data-i18n="projectsSub">A selection of public repositories and tools.</p></div></div>
+        <div class="grid">
+          <article class="card"><div class="meta"><span class="tag">Browser tools</span><span class="tag">JavaScript</span></div><h3>Anonymous Inspector Hub & ChatGPT Manager</h3><p data-i18n="aihDesc">A modular browser inspection toolkit for authorized analysis, alongside a userscript-based manager for organizing ChatGPT conversations and projects.</p><div class="links"><a href="https://libertyir.github.io/TamperMonkeyAddOns/" target="_blank" rel="noopener" data-i18n="liveSite">Project hub ↗</a><a href="https://github.com/libertyir/TamperMonkeyAddOns" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+          <article class="card"><div class="meta"><span class="tag">Market data</span><span class="tag">Cloudflare</span><span class="tag">API</span></div><h3>Coinicap Markets</h3><p data-i18n="marketsDesc">An open-source market-data aggregation project for Iranian exchanges, with a separated API service and multilingual web client.</p><div class="links"><a href="https://coinicap.com" target="_blank" rel="noopener">Coinicap ↗</a><a href="https://github.com/libertyir/CoinicapMarkets" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+          <article class="card"><div class="meta"><span class="tag">Network tools</span><span class="tag">Python</span></div><h3>AzadrahPy</h3><p data-i18n="azadrahDesc">A collection of domain and IP scanning utilities, including CIDR workflows, GeoIP input and certificate-based domain discovery.</p><div class="links"><a href="https://github.com/libertyir/AzadrahPy" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+          <article class="card"><div class="meta"><span class="tag">Networking</span><span class="tag">Proxy</span></div><h3>MasterHttpRelayVPN</h3><p data-i18n="relayDesc">A local HTTP relay/proxy project built around a Google Apps Script relay, with optional exit-node deployment paths.</p><div class="links"><a href="https://github.com/libertyir/MasterHttpRelayVPN" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+          <article class="card"><div class="meta"><span class="tag">Data encoding</span><span class="tag">PNG</span><span class="tag">Analysis</span></div><h3>Color-Sequence Image Encoder</h3><p data-i18n="colorDesc">An experimental system that encodes sequences into exact-color PNG grids and provides structural validation and statistical pattern analysis.</p><div class="links"><a href="https://github.com/libertyir/color-sequence-encoder" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+          <article class="card"><div class="meta"><span class="tag">Security education</span></div><h3>HackMe</h3><p data-i18n="hackmeDesc">A project space focused on teaching security concepts, hacking fundamentals and penetration-testing topics.</p><div class="links"><a href="https://github.com/libertyir/HackMe" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+          <article class="card"><div class="meta"><span class="tag">Security research</span><span class="tag">Odoo</span></div><h3>OdooExp</h3><p data-i18n="odooDesc">A repository for experimenting with Odoo security assessment and database interaction techniques. Use only in authorized environments.</p><div class="links"><a href="https://github.com/libertyir/OdooExp" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+          <article class="card"><div class="meta"><span class="tag">Community</span><span class="tag">Open data</span></div><h3>Warning List</h3><p data-i18n="warningDesc">A community-oriented repository for maintaining documented warnings and supporting evidence about projects.</p><div class="links"><a href="https://github.com/libertyir/warning-list" target="_blank" rel="noopener">GitHub ↗</a></div></article>
+        </div>
+        <p class="note" data-i18n="projectsNote">Project status and feature sets evolve. Repository documentation is the source of truth for current implementation details. Some repositories are experiments or works in progress.</p>
+      </section>
+
+      <section id="coinicap">
+        <div class="feature">
+          <div class="featurebox"><div class="eyebrow">Coinicap</div><h2 data-i18n="coinTitle">Market information and community</h2><p data-i18n="coinText">Coinicap is a separate project and community focused on cryptocurrency market information and related tools. Visit the website for the platform and follow the social channels for updates and discussion.</p><div class="actions"><a class="btn" href="https://coinicap.com" target="_blank" rel="noopener" data-i18n="visitCoin">Visit Coinicap ↗</a></div></div>
+          <div class="featurebox"><h2 data-i18n="followCoin">Follow Coinicap</h2><div class="socials"><a class="social" href="https://x.com/coinicap" target="_blank" rel="noopener"><strong>Twitter / X</strong><span>@coinicap ↗</span></a><a class="social" href="https://t.me/coinicap" target="_blank" rel="noopener"><strong>Telegram</strong><span>t.me/coinicap ↗</span></a></div></div>
+        </div>
+      </section>
+
+      <section id="connect">
+        <div class="section-head"><div><h2 data-i18n="connectTitle">Connect</h2><p class="sub" data-i18n="connectSub">Follow personal updates or explore the code.</p></div></div>
+        <div class="socials">
+          <a class="social" href="https://x.com/mah_azadi" target="_blank" rel="noopener"><strong>Personal Twitter / X</strong><span>@mah_azadi ↗</span></a>
+          <a class="social" href="https://github.com/libertyir" target="_blank" rel="noopener"><strong>GitHub</strong><span>github.com/libertyir ↗</span></a>
+          <a class="social" href="https://coinicap.com" target="_blank" rel="noopener"><strong>Coinicap</strong><span>coinicap.com ↗</span></a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span>© <span id="year"></span> Mah Azadi</span><span data-i18n="footer">Independent work, open exploration and practical tools.</span></footer>
+<script>
+const translations = {
+en:{
+navProjects:"Projects",navAbout:"About",navConnect:"Connect",eyebrow:"Independent projects · Software · Research",
+heroTitle:"Building useful tools and exploring how systems work.",heroLead:"I'm Mah Azadi. This is a home for my software projects, experiments and ongoing work — from browser automation and security tooling to market data infrastructure.",explore:"Explore projects ↓",
+projectsTitle:"Projects & experiments",projectsSub:"A selection of public repositories and tools.",
+aihDesc:"A modular browser inspection toolkit for authorized analysis, alongside a userscript-based manager for organizing ChatGPT conversations and projects.",
+liveSite:"Project hub ↗",marketsDesc:"An open-source market-data aggregation project for Iranian exchanges, with a separated API service and multilingual web client.",
+azadrahDesc:"A collection of domain and IP scanning utilities, including CIDR workflows, GeoIP input and certificate-based domain discovery.",
+relayDesc:"A local HTTP relay/proxy project built around a Google Apps Script relay, with optional exit-node deployment paths.",
+colorDesc:"An experimental system that encodes sequences into exact-color PNG grids and provides structural validation and statistical pattern analysis.",
+hackmeDesc:"A project space focused on teaching security concepts, hacking fundamentals and penetration-testing topics.",
+odooDesc:"A repository for experimenting with Odoo security assessment and database interaction techniques. Use only in authorized environments.",
+warningDesc:"A community-oriented repository for maintaining documented warnings and supporting evidence about projects.",
+projectsNote:"Project status and feature sets evolve. Repository documentation is the source of truth for current implementation details. Some repositories are experiments or works in progress.",
+coinTitle:"Market information and community",coinText:"Coinicap is a separate project and community focused on cryptocurrency market information and related tools. Visit the website for the platform and follow the social channels for updates and discussion.",visitCoin:"Visit Coinicap ↗",followCoin:"Follow Coinicap",
+connectTitle:"Connect",connectSub:"Follow personal updates or explore the code.",footer:"Independent work, open exploration and practical tools."
+},
+fa:{
+navProjects:"پروژه‌ها",navAbout:"درباره",navConnect:"ارتباط",eyebrow:"پروژه‌های مستقل · نرم‌افزار · پژوهش",
+heroTitle:"ساخت ابزارهای کاربردی و کشف سازوکار سیستم‌ها.",heroLead:"من ماه آزادی هستم. اینجا مجموعه‌ای از پروژه‌های نرم‌افزاری، آزمایش‌ها و فعالیت‌های در حال توسعه‌ام را معرفی می‌کنم؛ از ابزارهای مرورگر و امنیت تا زیرساخت داده‌های بازار.",
+explore:"مشاهده پروژه‌ها ↓",projectsTitle:"پروژه‌ها و تجربه‌ها",projectsSub:"گزیده‌ای از مخازن عمومی و ابزارهای توسعه‌یافته.",
+aihDesc:"مجموعه‌ای ماژولار برای بررسی و تحلیل مجاز وب‌سایت‌ها، در کنار ابزار مدیریت گفتگوها و پروژه‌های ChatGPT از طریق Userscript.",
+liveSite:"مرکز پروژه‌ها ↗",marketsDesc:"پروژه متن‌باز تجمیع داده بازار صرافی‌های ایرانی با سرویس API مستقل و رابط وب چندزبانه.",
+azadrahDesc:"مجموعه ابزارهای بررسی دامنه و IP، شامل پشتیبانی CIDR، داده GeoIP و استخراج دامنه از گواهی SSL.",
+relayDesc:"پروژه پراکسی و رله محلی HTTP مبتنی بر Google Apps Script با امکان استفاده از Exit Node.",
+colorDesc:"سامانه‌ای آزمایشی برای کدگذاری توالی داده در شبکه‌های PNG با رنگ‌های دقیق، اعتبارسنجی ساختاری و تحلیل آماری الگوها.",
+hackmeDesc:"فضایی برای آموزش مفاهیم امنیت، مبانی هک و موضوعات تست نفوذ.",
+odooDesc:"مخزنی برای آزمایش روش‌های ارزیابی امنیت Odoo و تعامل با پایگاه داده؛ فقط در محیط‌های دارای مجوز استفاده شود.",
+warningDesc:"مخزنی جامعه‌محور برای نگهداری هشدارهای مستند و شواهد مرتبط با پروژه‌ها.",
+projectsNote:"وضعیت و امکانات پروژه‌ها در طول زمان تغییر می‌کند. مستندات هر مخزن مرجع جزئیات پیاده‌سازی فعلی است. برخی مخازن آزمایشی یا در حال توسعه هستند.",
+coinTitle:"اطلاعات بازار و جامعه کوینی‌کپ",coinText:"کوینی‌کپ پروژه و جامعه‌ای مستقل با تمرکز بر اطلاعات بازار رمزارزها و ابزارهای مرتبط است. برای استفاده از پلتفرم به وب‌سایت سر بزنید و برای خبرها و گفتگوها شبکه‌های اجتماعی را دنبال کنید.",
+visitCoin:"ورود به کوینی‌کپ ↗",followCoin:"دنبال‌کردن کوینی‌کپ",connectTitle:"راه‌های ارتباطی",connectSub:"برای دنبال‌کردن فعالیت‌های شخصی یا مشاهده کدها.",footer:"فعالیت مستقل، کاوش آزاد و ساخت ابزارهای کاربردی."
+}
+};
+let lang="en";
+function setLanguage(next){lang=next;document.documentElement.lang=next;document.documentElement.dir=next==="fa"?"rtl":"ltr";document.querySelectorAll("[data-i18n]").forEach(el=>{const key=el.dataset.i18n;if(translations[next][key])el.textContent=translations[next][key]});document.getElementById("langToggle").textContent=next==="en"?"فارسی":"English"}
+document.getElementById("langToggle").addEventListener("click",()=>setLanguage(lang==="en"?"fa":"en"));
+document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
